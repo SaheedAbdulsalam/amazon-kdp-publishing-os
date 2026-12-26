@@ -1,0 +1,5 @@
+# Agent / local workspace state
+.workbuddy-ai/
+.claude/
+.DS_Store
+Thumbs.db
